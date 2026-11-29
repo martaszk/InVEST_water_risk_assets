@@ -1,0 +1,40 @@
+# Pipeline results (one folder per run)
+results/
+
+# Large raster inputs are shared via Zenodo, not git (see input/README.md)
+input/rasters/
+# Full asset database workbook; the pipeline reads its Assets sheet, exported to input/assets/*.csv
+input/assets/Spain_water_risk_asset_database_*.xlsx
+*.tif
+*.tiff
+*.gpkg.bak
+*.qix
+
+# Python: byte-compiled files and caches
+__pycache__/
+*.py[cod]
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Python: environments and packaging
+.venv/
+venv/
+env/
+.env
+*.egg-info/
+build/
+dist/
+
+# Editors and operating system
+.vscode/
+.idea/
+~$*
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Renders of the Markdown files
+/*.html
+/*_files/

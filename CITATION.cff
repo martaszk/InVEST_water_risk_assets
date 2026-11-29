@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below, and cite the article once it is published."
+title: "InVEST water risk: economic assets in landscapes with low ecosystem service supply, peninsular Spain"
+type: software
+authors:
+  - family-names: Sylla
+    given-names: Marta
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/martaszk/InVEST_water_risk_assets"
+keywords:
+  - ecosystem services
+  - InVEST
+  - water risk
+  - nature-related financial risk
+  - Spain

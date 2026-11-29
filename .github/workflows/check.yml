@@ -1,0 +1,19 @@
+# Installs the pinned requirements and imports every module of the pipeline (no data needed; the rasters are on
+# Zenodo). A full run with the data is described in README.md.
+name: check
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: python -m compileall -q .
+      - run: python -c "import run, validate; print('steps', sorted(run.parse_steps(None)))"

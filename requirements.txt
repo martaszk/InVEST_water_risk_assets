@@ -1,0 +1,12 @@
+# Python 3.12. Install with uv:  uv venv --python 3.12 && uv pip install -r requirements.txt
+numpy==2.2.6
+pandas==2.3.3
+geopandas==1.1.1
+rasterio==1.4.4          # raster reading; wheels bundle GDAL
+rasterstats==0.20.0      # hexagon zonal statistics (step 02)
+shapely==2.1.2           # hexagons
+pyproj==3.7.1            # CRS transforms for the maps
+matplotlib==3.10.0       # figures and maps
+openpyxl==3.1.5          # writes the per-asset Excel export (step 06)
+PyYAML==6.0.3            # run_settings.yaml (run.py)
+cmcrameri==1.10          # Crameri colour maps of the article figures (step 07)
